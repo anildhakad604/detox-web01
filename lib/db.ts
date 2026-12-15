@@ -42,7 +42,7 @@ export type NewOrder = {
     whatever its padding (RRRCRM0919 counts as 919), so numbers never repeat.
   - The WHILE loop is the "agar ye ID pehle se hai to ek badha do" check.
 */
-const INSERT_SQL = `
+export const INSERT_SQL = `
 SET XACT_ABORT ON;
 BEGIN TRAN;
 
@@ -74,13 +74,10 @@ VALUES
 COMMIT;
 `;
 
-export async function insertOrder(
-  o: NewOrder,
-  tx?: sql.Transaction
-): Promise<{ id: number; orderId: string }> {
-  const req = tx ? new sql.Request(tx) : (await getPool()).request();
-  const r = await req
-    .input("prefix", sql.VarChar(20), ORDER_PREFIX)
+/** Binds every parameter INSERT_SQL needs. */
+export function bindOrder(req: sql.Request, o: NewOrder, prefix = ORDER_PREFIX): sql.Request {
+  return req
+    .input("prefix", sql.VarChar(20), prefix)
     .input("name", sql.NVarChar(sql.MAX), o.name)
     .input("mobile", sql.VarChar(50), o.mobile)
     .input("address", sql.NVarChar(sql.MAX), o.address)
@@ -93,8 +90,15 @@ export async function insertOrder(
     .input("price", sql.Float, o.price)
     .input("tehsil", sql.NVarChar(150), o.tehsil)
     .input("district", sql.NVarChar(150), o.district)
-    .input("state", sql.NVarChar(150), o.state)
-    .query<{ Id: number; OrderId: string }>(INSERT_SQL);
+    .input("state", sql.NVarChar(150), o.state);
+}
+
+export async function insertOrder(
+  o: NewOrder,
+  tx?: sql.Transaction
+): Promise<{ id: number; orderId: string }> {
+  const req = tx ? new sql.Request(tx) : (await getPool()).request();
+  const r = await bindOrder(req, o).query<{ Id: number; OrderId: string }>(INSERT_SQL);
   const row = r.recordset[0];
   return { id: row.Id, orderId: row.OrderId };
 }

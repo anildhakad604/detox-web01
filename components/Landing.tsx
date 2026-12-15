@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { LABELS, PRICES, nm10 } from "@/lib/pricing";
+import { LABELS, PRICES, nm10, typingMobile } from "@/lib/pricing";
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -161,7 +161,7 @@ export default function Landing() {
   }
 
   function onMobile(v: string) {
-    const n = nm10(v);
+    const n = typingMobile(v);
     setMobile(n);
     lead(n);
   }

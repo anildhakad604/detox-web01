@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { PRICES, nm10, toQty } from "@/lib/pricing";
+import { PRICES, nm10, splitAddress, toQty } from "@/lib/pricing";
 import { badKey, readJson } from "@/lib/server";
 import { insertOrder } from "@/lib/db";
 import { lookupPincode } from "@/lib/pincode";
@@ -21,10 +21,9 @@ export async function POST(req: Request) {
 
   if (name.length < 2) return NextResponse.json({ ok: false, error: "कृपया अपना पूरा नाम लिखें" });
   if (!/^[6-9][0-9]{9}$/.test(mobile)) return NextResponse.json({ ok: false, error: "सही 10 अंकों का मोबाइल नंबर लिखें" });
-  const m = fullAddress.match(/^([\s\S]*?)[,\s]*([0-9]{6})$/);
-  if (!m || m[1].trim().length < 8) return NextResponse.json({ ok: false, error: "कृपया पूरा पता लिखें" });
-  const address = m[1].trim();
-  const pincode = m[2];
+  const parts = splitAddress(fullAddress);
+  if (!parts || parts.address.length < 8) return NextResponse.json({ ok: false, error: "कृपया पूरा पता लिखें" });
+  const { address, pincode } = parts;
 
   const amount = PRICES[qty];
   const host = (req.headers.get("x-forwarded-host") || req.headers.get("host") || "").replace(/^www\./, "");
