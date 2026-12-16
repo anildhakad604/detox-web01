@@ -37,12 +37,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           property="og:description"
           content="गुटखा, तंबाकू, बीड़ी, सिगरेट व शराब की आदत कम करने में सहायक आयुर्वेदिक हर्बल प्रोग्राम। घर बैठे COD पर, पूरे भारत में।"
         />
-        <meta property="og:image" content="https://prakritiherbs.fun/assets/no-addiction-powder.jpg" />
-        <meta property="og:url" content="https://prakritiherbs.fun/" />
+        <meta property="og:image" content="https://www.desipowerhub.com/assets/no-addiction-powder.jpg" />
+        <meta property="og:url" content="https://www.desipowerhub.com/" />
         <meta property="og:site_name" content="RRR HERBS" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="नशे की आदत कम करने में आयुर्वेदिक सहायता" />
-        <meta name="twitter:image" content="https://prakritiherbs.fun/assets/no-addiction-powder.jpg" />
+        <meta name="twitter:image" content="https://www.desipowerhub.com/assets/no-addiction-powder.jpg" />
         {PIXEL_IDS.length > 0 && (
           <>
             <script dangerouslySetInnerHTML={{ __html: pixelScript }} />
