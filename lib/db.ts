@@ -68,7 +68,7 @@ INSERT INTO dbo.TblOrders
 OUTPUT INSERTED.Id, INSERTED.OrderId
 VALUES
   (@orderId, DATEADD(MINUTE, 330, GETUTCDATE()), @name, @mobile, @address, @city, @pincode,
-   'Confirm Order', @source, 'Pending', @remark, @productName, @quantity, @price,
+   'New', @source, 'Pending', @remark, @productName, @quantity, @price,
    @tehsil, @district, @state, @source);
 
 COMMIT;
