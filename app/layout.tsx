@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "नशे की आदत कम करने में आयुर्वेदिक सहायता | डोज़ 1 + डोज़ 2 | COD",
+  title: "नशे की आदत कम करने में आयुर्वेदिक सहायता | नो एडिक्शन पाउडर | COD",
   description:
-    "गुटखा, तंबाकू, बीड़ी, सिगरेट व शराब की आदत कम करने में सहायक आयुर्वेदिक हर्बल प्रोग्राम। डोज़ 1 + डोज़ 2। घर बैठे COD पर, पूरे भारत में।",
+    "गुटखा, तंबाकू, बीड़ी, सिगरेट व शराब की आदत कम करने में सहायक आयुर्वेदिक हर्बल प्रोग्राम। नो एडिक्शन पाउडर। घर बैठे COD पर, पूरे भारत में।",
 };
 
 export const viewport: Viewport = {
@@ -32,17 +32,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="hi">
       <head>
         <meta property="og:type" content="product" />
-        <meta property="og:title" content="नशे की आदत कम करने में आयुर्वेदिक सहायता | डोज़ 1 + डोज़ 2" />
+        <meta property="og:title" content="नशे की आदत कम करने में आयुर्वेदिक सहायता | नो एडिक्शन पाउडर" />
         <meta
           property="og:description"
           content="गुटखा, तंबाकू, बीड़ी, सिगरेट व शराब की आदत कम करने में सहायक आयुर्वेदिक हर्बल प्रोग्राम। घर बैठे COD पर, पूरे भारत में।"
         />
-        <meta property="og:image" content="https://prakritiherbs.fun/assets/four-piece-pack.jpg" />
+        <meta property="og:image" content="https://prakritiherbs.fun/assets/no-addiction-powder.jpg" />
         <meta property="og:url" content="https://prakritiherbs.fun/" />
-        <meta property="og:site_name" content="Rohtak Ayurveda" />
+        <meta property="og:site_name" content="RRR HERBS" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="नशे की आदत कम करने में आयुर्वेदिक सहायता" />
-        <meta name="twitter:image" content="https://prakritiherbs.fun/assets/four-piece-pack.jpg" />
+        <meta name="twitter:image" content="https://prakritiherbs.fun/assets/no-addiction-powder.jpg" />
         {PIXEL_IDS.length > 0 && (
           <>
             <script dangerouslySetInnerHTML={{ __html: pixelScript }} />

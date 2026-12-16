@@ -6,7 +6,7 @@ import { lookupPincode } from "@/lib/pincode";
 
 export const runtime = "nodejs";
 
-const PRODUCT_NAME = "Anti Addiction Dose 1 + Dose 2";
+const PRODUCT_NAME = "No Addiction Powder";
 const PACK_TEXT: Record<number, string> = { 1: "1 Set (1 month)", 2: "2 Set (2 months)", 3: "3 Months Course" };
 
 export async function POST(req: Request) {
@@ -49,7 +49,7 @@ export async function POST(req: Request) {
     console.error("ORDER_SAVE_FAILED", (e as Error).message, JSON.stringify({ name, mobile, address, pincode, qty, amount, source, utm: b.utm }));
     return NextResponse.json({
       ok: false,
-      error: "ऑर्डर सेव नहीं हो पाया। कृपया दोबारा कोशिश करें या कॉल करें: +91 8699286724",
+      error: "ऑर्डर सेव नहीं हो पाया। कृपया दोबारा कोशिश करें या कॉल करें: +91 9752604144",
     });
   }
 }

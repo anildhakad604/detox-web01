@@ -7,8 +7,8 @@ import { LABELS, PRICES, nm10, typingMobile } from "@/lib/pricing";
 
 const SITE_KEY = process.env.NEXT_PUBLIC_SITE_KEY || "";
 const API = "/api/fun-cod";
-const PHONE_HREF = "tel:+918699286724";
-const PHONE_TEXT = "+91 8699286724";
+const PHONE_HREF = "tel:+919752604144";
+const PHONE_TEXT = "+91 9752604144";
 const CONTENT = { content_name: "Anti Addiction", content_ids: ["anti-addiction"] };
 
 type Fbq = (...args: unknown[]) => void;
@@ -309,32 +309,32 @@ export default function Landing() {
       <nav className="nav">
         <div className="w">
           <div className="brand">
-            Rohtak Ayurveda<small>आयुर्वेदिक हर्बल सपोर्ट</small>
+            RRR HERBS<small>आयुर्वेदिक हर्बल सपोर्ट</small>
           </div>
         </div>
       </nav>
 
       <header>
         <div className="w">
-          <div className="pill">100% आयुर्वेदिक · 2-चरणीय हर्बल प्रोग्राम</div>
+          <div className="pill">100% आयुर्वेदिक · नो एडिक्शन पाउडर</div>
           <h1>
             गुटखा, तंबाकू, बीड़ी, सिगरेट व शराब की <span className="hl">आदत कम करने</span> में आयुर्वेदिक सहायता
           </h1>
           <p className="hsub">
-            छोड़ना चाहते हैं, पर हर बार तलब जीत जाती है? नशे की तलब कम करने में सहायक हर्बल प्रोग्राम — डोज़ 1 +
-            डोज़ 2। घर बैठे, COD पर।
+            छोड़ना चाहते हैं, पर हर बार तलब जीत जाती है? नशे की तलब कम करने में सहायक हर्बल प्रोग्राम — नो एडिक्शन
+            पाउडर। घर बैठे, COD पर।
           </p>
           <div className="hbox">
             <img
-              src="/assets/four-piece-pack.jpg"
-              alt="हर्बल सपोर्ट प्रोग्राम — डोज़ 1 + डोज़ 2"
+              src="/assets/no-addiction-powder.jpg"
+              alt="NO ADDICTION Powder — आयुर्वेदिक हर्बल सपोर्ट"
               width={800}
               height={852}
               fetchPriority="high"
             />
           </div>
           <div className="pbox">
-            <div className="ttl">हर्बल सपोर्ट प्रोग्राम — डोज़ 1 + डोज़ 2</div>
+            <div className="ttl">हर्बल सपोर्ट प्रोग्राम — नो एडिक्शन पाउडर</div>
             <div className="row">
               <span className="mrp">₹2100</span>
               <span className="now">₹1470</span>
@@ -369,7 +369,7 @@ export default function Landing() {
           </div>
           <div className="badge">
             <div className="e">🏥</div>
-            <b>रोहतक आयुर्वेदा सपोर्ट</b>
+            <b>RRR HERBS सपोर्ट</b>
             <span>दवाइयाँ व सहायता</span>
           </div>
         </div>
@@ -411,6 +411,18 @@ export default function Landing() {
           <li>परिवार के सहयोग से नशा छोड़ने की राह आसान बनाने में मददगार</li>
           <li>हज़ारों परिवारों का भरोसेमंद विकल्प</li>
         </ul>
+        <div className="hbox" style={{ border: "1px solid var(--line)" }}>
+          <video
+            src="/assets/no-addiction-podcast-video.mp4"
+            poster="/assets/no-addiction-podcast-video-poster.jpg"
+            aria-label="पुरानी आदतों से बाहर निकलना मुश्किल क्यों होता है — वीडियो"
+            width={720}
+            height={1280}
+            controls
+            playsInline
+            preload="none"
+          />
+        </div>
       </section>
 
       <section className="alt">
@@ -435,7 +447,7 @@ export default function Landing() {
       <section className="w desc">
         <h2>उत्पाद का विवरण</h2>
         <p className="lead" style={{ fontWeight: 800, color: "var(--g)", fontSize: 15 }}>
-          डोज़ 1 + डोज़ 2
+          नो एडिक्शन पाउडर
         </p>
         <p>
           गुटखा, तंबाकू, बीड़ी, सिगरेट या शराब जैसी नशे की आदत धीरे-धीरे व्यक्ति के शरीर, मन और परिवार को प्रभावित
@@ -443,7 +455,7 @@ export default function Landing() {
           चिड़चिड़ापन महसूस कर सकता है।
         </p>
         <p>
-          यह हर्बल सपोर्ट प्रोग्राम आयुर्वेदिक जड़ी-बूटियों से तैयार एक विशेष 2-चरणीय फ़ॉर्मूला है, जो नशे की तलब को
+          यह हर्बल सपोर्ट प्रोग्राम आयुर्वेदिक जड़ी-बूटियों से तैयार एक विशेष हर्बल फ़ॉर्मूला है, जो नशे की तलब को
           कम करने और शरीर को अंदर से सहारा देने में सहायक माना जाता है। यह शरीर-मन को प्राकृतिक रूप से संतुलित रखने
           में मदद करता है।
         </p>
@@ -452,32 +464,30 @@ export default function Landing() {
           के लिए उपयोगी विकल्प है जो नशे की आदत से दूरी बनाकर एक बेहतर जीवन की ओर बढ़ना चाहते हैं।
         </p>
         <div className="hbox" style={{ border: "1px solid var(--line)" }}>
-          <img src="/assets/dose1-dose2-drops.jpg" alt="डोज़ 1 और डोज़ 2 ड्रॉप" width={900} height={506} loading="lazy" />
+          <img
+            src="/assets/no-addiction-powder-before-after.jpg"
+            alt="नो एडिक्शन पाउडर — पहले और बाद में"
+            width={900}
+            height={1200}
+            loading="lazy"
+          />
         </div>
       </section>
 
       <section className="alt">
         <div className="w">
-          <h2>2-चरणीय हर्बल प्रोग्राम</h2>
+          <h2>आसान हर्बल प्रोग्राम</h2>
           <p className="lead">आसान तरीका जो आपकी दिनचर्या में बिना झंझट फ़िट हो जाए।</p>
           <div className="step">
             <div className="num">1</div>
             <div>
-              <b>डोज़ 1</b>
+              <b>नो एडिक्शन पाउडर</b>
               <br />
-              <span>शरीर और मन को संतुलित रखने तथा अंदर से सहारा देने में सहायक।</span>
+              <span>शरीर और मन को संतुलित रखने तथा नशे की तलब और आदत पर नियंत्रण बनाने में सहायक।</span>
             </div>
           </div>
           <div className="step">
             <div className="num">2</div>
-            <div>
-              <b>डोज़ 2</b>
-              <br />
-              <span>नशे की तलब और आदत पर नियंत्रण बनाने में सहायक।</span>
-            </div>
-          </div>
-          <div className="step">
-            <div className="num">3</div>
             <div>
               <b>नियमित इस्तेमाल</b>
               <br />
@@ -485,12 +495,15 @@ export default function Landing() {
             </div>
           </div>
           <div className="hbox" style={{ background: "#fff", border: "1px solid var(--line)" }}>
-            <img
-              src="/assets/dose1-capsule-dose2-powder.jpg"
-              alt="डोज़ 1 कैप्सूल और डोज़ 2 पाउडर"
-              width={900}
-              height={672}
-              loading="lazy"
+            <video
+              src="/assets/no-addiction-powder-video.mp4"
+              poster="/assets/no-addiction-powder-video-poster.jpg"
+              aria-label="नो एडिक्शन पाउडर — वीडियो"
+              width={478}
+              height={850}
+              controls
+              playsInline
+              preload="none"
             />
           </div>
         </div>
@@ -525,7 +538,7 @@ export default function Landing() {
               <li>100% आयुर्वेदिक फ़ॉर्मूला</li>
               <li>कैश ऑन डिलीवरी उपलब्ध</li>
               <li>पूरे भारत में डिलीवरी</li>
-              <li>रोहतक आयुर्वेदा द्वारा सपोर्ट</li>
+              <li>RRR HERBS द्वारा सपोर्ट</li>
             </ul>
           </div>
         </div>
@@ -543,7 +556,7 @@ export default function Landing() {
             <span className="now">₹1470</span>
           </div>
           <div style={{ fontSize: 12.5, opacity: 0.92, marginBottom: 13 }}>
-            आज ऑर्डर पर ₹630 की छूट · डोज़ 1 + डोज़ 2 · COD · पूरे भारत
+            आज ऑर्डर पर ₹630 की छूट · नो एडिक्शन पाउडर · COD · पूरे भारत
           </div>
           <button className="cta gold ob" onClick={openM}>
             अभी ऑर्डर करें (COD)
@@ -592,7 +605,7 @@ export default function Landing() {
         </div>
         <div className="faq">
           <b>कैसे इस्तेमाल करें?</b>
-          <p>डोज़ 1 और डोज़ 2 — पैक पर बताए गए तरीके से रोज़ लें। निरंतरता ही सबसे बड़ी कुंजी है।</p>
+          <p>नो एडिक्शन पाउडर — पैक पर बताए गए तरीके से रोज़ लें। निरंतरता ही सबसे बड़ी कुंजी है।</p>
         </div>
         <div className="faq">
           <b>पैकिंग पर क्या लिखा होगा?</b>
@@ -616,9 +629,9 @@ export default function Landing() {
 
       <footer>
         <div className="w">
-          <b style={{ fontSize: 14 }}>Rohtak Ayurveda</b>
+          <b style={{ fontSize: 14 }}>RRR HERBS</b>
           <br />
-          रोहतक आयुर्वेदा द्वारा सपोर्ट · ऑर्डर:{" "}
+          RRR HERBS द्वारा सपोर्ट · ऑर्डर:{" "}
           <a className="ns-call" href={PHONE_HREF}>
             📞 {PHONE_TEXT}
           </a>
@@ -647,7 +660,7 @@ export default function Landing() {
           </button>
           <div className="em">🌿</div>
           <h3>रुकिए — आज का ऑफ़र छूट रहा है</h3>
-          <p>डोज़ 1 + डोज़ 2 का पूरा प्रोग्राम, आज ₹630 की छूट के साथ। पैसे डिलीवरी पर।</p>
+          <p>नो एडिक्शन पाउडर का पूरा प्रोग्राम, आज ₹630 की छूट के साथ। पैसे डिलीवरी पर।</p>
           <div className="pr">
             <span className="m">₹2100</span>
             <span className="n">₹1470</span>

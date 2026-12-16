@@ -3,7 +3,7 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:system-ui,-apple-system,'Noto Sans Devanagari',Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
 .w{max-width:480px;margin:0 auto;padding:0 14px}
-img{max-width:100%;height:auto;display:block}
+img,video{max-width:100%;height:auto;display:block}
 .top{background:var(--y);color:#3a2f10;text-align:center;font-size:12.5px;font-weight:800;padding:8px 10px}
 .nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
 .nav .w{display:flex;align-items:center;justify-content:space-between;height:52px}
