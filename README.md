@@ -24,7 +24,7 @@ npm run build && npm start   # production
 ## Settings (`.env.local`)
 
 - `NEXT_PUBLIC_SITE_KEY`: the key the API requires in the `x-site-key` header
-- `NEXT_PUBLIC_FB_PIXEL_IDS`: Meta Pixel IDs, comma separated (empty = pixel off)
+- `NEXT_PUBLIC_FB_PIXEL_IDS`: extra Meta Pixel IDs, comma separated. The desipowerhub.com dataset `3067255646983371` is always loaded (set in `app/layout.tsx`).
 - `MSSQL_CONNECTION`: SQL Server connection string for the orders table (required)
 - `ORDER_ID_PREFIX` (optional, default `RRRCRM`) and `ORDER_SOURCE` (optional, default = site domain)
 

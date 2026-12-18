@@ -15,10 +15,17 @@ export const viewport: Viewport = {
   themeColor: "#39593d",
 };
 
-const PIXEL_IDS = (process.env.NEXT_PUBLIC_FB_PIXEL_IDS || "")
-  .split(",")
-  .map((s) => s.trim())
-  .filter(Boolean);
+// Meta dataset (Pixel) for desipowerhub.com. Always loaded; IDs in
+// NEXT_PUBLIC_FB_PIXEL_IDS are added to it (duplicates are ignored).
+const DESIPOWERHUB_DATASET_ID = "3067255646983371";
+
+const PIXEL_IDS = Array.from(
+  new Set(
+    [DESIPOWERHUB_DATASET_ID, ...(process.env.NEXT_PUBLIC_FB_PIXEL_IDS || "").split(",")]
+      .map((s) => s.trim())
+      .filter((s) => /^\d+$/.test(s)),
+  ),
+);
 
 const pixelScript = `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -47,14 +54,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <>
             <script dangerouslySetInnerHTML={{ __html: pixelScript }} />
             <noscript>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                height="1"
-                width="1"
-                style={{ display: "none" }}
-                alt=""
-                src={`https://www.facebook.com/tr?id=${PIXEL_IDS[0]}&ev=PageView&noscript=1`}
-              />
+              {PIXEL_IDS.map((id) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  key={id}
+                  height="1"
+                  width="1"
+                  style={{ display: "none" }}
+                  alt=""
+                  src={`https://www.facebook.com/tr?id=${id}&ev=PageView&noscript=1`}
+                />
+              ))}
             </noscript>
           </>
         )}
